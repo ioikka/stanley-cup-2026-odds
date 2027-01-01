@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2027-01-01T09:29:52Z",
+    "lastUpdated": "2027-01-01T17:59:09Z",
     "sources": [
       "hockeystats"
     ],
@@ -37,13 +37,13 @@
       "bg": "#477124",
       "accent": "#792E4C"
     },
-    "EDM": {
-      "bg": "#FFB81C",
-      "accent": "#041E42"
-    },
     "WSH": {
       "bg": "#000000",
       "accent": "#FFFFFF"
+    },
+    "EDM": {
+      "bg": "#FFB81C",
+      "accent": "#041E42"
     },
     "TB": {
       "bg": "#002868",
@@ -77,13 +77,13 @@
       "bg": "#000000",
       "accent": "#FFB81C"
     },
-    "BUF": {
-      "bg": "#274488",
-      "accent": "#FFB81C"
-    },
     "STL": {
       "bg": "#000000",
       "accent": "#FFFFFF"
+    },
+    "BUF": {
+      "bg": "#274488",
+      "accent": "#FFB81C"
     },
     "WPG": {
       "bg": "#000000",
@@ -138,15 +138,15 @@
     {
       "name": "Carolina Hurricanes",
       "abbr": "CAR",
-      "odds": "+573",
-      "prob": 14.9,
+      "odds": "+586",
+      "prob": 14.6,
       "tier": "fav",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Colorado Avalanche",
       "abbr": "COL",
-      "odds": "+751",
+      "odds": "+744",
       "prob": 11.8,
       "tier": "fav",
       "status": "Live odds (hockeystats)"
@@ -154,31 +154,31 @@
     {
       "name": "Florida Panthers",
       "abbr": "FLA",
-      "odds": "+788",
-      "prob": 11.3,
+      "odds": "+798",
+      "prob": 11.1,
       "tier": "fav",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Dallas Stars",
       "abbr": "DAL",
-      "odds": "+1064",
-      "prob": 8.6,
+      "odds": "+1041",
+      "prob": 8.8,
       "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "New Jersey Devils",
       "abbr": "NJD",
-      "odds": "+1072",
-      "prob": 8.5,
+      "odds": "+1064",
+      "prob": 8.6,
       "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Vegas Golden Knights",
       "abbr": "VGK",
-      "odds": "+1221",
+      "odds": "+1219",
       "prob": 7.6,
       "tier": "con",
       "status": "Live odds (hockeystats)"
@@ -186,55 +186,55 @@
     {
       "name": "Minnesota Wild",
       "abbr": "MIN",
-      "odds": "+1405",
+      "odds": "+1406",
       "prob": 6.6,
-      "tier": "con",
-      "status": "Live odds (hockeystats)"
-    },
-    {
-      "name": "Edmonton Oilers",
-      "abbr": "EDM",
-      "odds": "+1689",
-      "prob": 5.6,
       "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Washington Capitals",
       "abbr": "WSH",
-      "odds": "+1673",
-      "prob": 5.6,
+      "odds": "+1629",
+      "prob": 5.8,
+      "tier": "con",
+      "status": "Live odds (hockeystats)"
+    },
+    {
+      "name": "Edmonton Oilers",
+      "abbr": "EDM",
+      "odds": "+1705",
+      "prob": 5.5,
       "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Tampa Bay Lightning",
       "abbr": "TB",
-      "odds": "+2235",
-      "prob": 4.3,
+      "odds": "+2290",
+      "prob": 4.2,
       "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Ottawa Senators",
       "abbr": "OTT",
-      "odds": "+3262",
+      "odds": "+3216",
       "prob": 3.0,
-      "tier": "horse",
+      "tier": "con",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Los Angeles Kings",
       "abbr": "LAK",
-      "odds": "+3276",
-      "prob": 3.0,
+      "odds": "+3322",
+      "prob": 2.9,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "New York Rangers",
       "abbr": "NYR",
-      "odds": "+5370",
+      "odds": "+5341",
       "prob": 1.8,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -242,7 +242,7 @@
     {
       "name": "Utah Mammoth",
       "abbr": "UTA",
-      "odds": "+5922",
+      "odds": "+5718",
       "prob": 1.7,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -250,15 +250,15 @@
     {
       "name": "Montreal Canadiens",
       "abbr": "MTL",
-      "odds": "+7934",
-      "prob": 1.2,
+      "odds": "+7545",
+      "prob": 1.3,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Nashville Predators",
       "abbr": "NSH",
-      "odds": "+9987",
+      "odds": "+10331",
       "prob": 1.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -266,31 +266,31 @@
     {
       "name": "Boston Bruins",
       "abbr": "BOS",
-      "odds": "+10553",
+      "odds": "+10630",
       "prob": 0.9,
-      "tier": "horse",
-      "status": "Live odds (hockeystats)"
-    },
-    {
-      "name": "Buffalo Sabres",
-      "abbr": "BUF",
-      "odds": "+14664",
-      "prob": 0.7,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "St. Louis Blues",
       "abbr": "STL",
-      "odds": "+15380",
-      "prob": 0.6,
+      "odds": "+14991",
+      "prob": 0.7,
+      "tier": "horse",
+      "status": "Live odds (hockeystats)"
+    },
+    {
+      "name": "Buffalo Sabres",
+      "abbr": "BUF",
+      "odds": "+14840",
+      "prob": 0.7,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
     },
     {
       "name": "Winnipeg Jets",
       "abbr": "WPG",
-      "odds": "+27575",
+      "odds": "+28095",
       "prob": 0.4,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -298,7 +298,7 @@
     {
       "name": "Anaheim Ducks",
       "abbr": "ANA",
-      "odds": "+27833",
+      "odds": "+28309",
       "prob": 0.4,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -306,7 +306,7 @@
     {
       "name": "New York Islanders",
       "abbr": "NYI",
-      "odds": "+36575",
+      "odds": "+37306",
       "prob": 0.3,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -314,7 +314,7 @@
     {
       "name": "Columbus Blue Jackets",
       "abbr": "CBJ",
-      "odds": "+76431",
+      "odds": "+81422",
       "prob": 0.1,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -322,7 +322,7 @@
     {
       "name": "San Jose Sharks",
       "abbr": "SJS",
-      "odds": "+89186",
+      "odds": "+98584",
       "prob": 0.1,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -330,7 +330,7 @@
     {
       "name": "Pittsburgh Penguins",
       "abbr": "PIT",
-      "odds": "+189773",
+      "odds": "+199900",
       "prob": 0.1,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -338,7 +338,7 @@
     {
       "name": "Seattle Kraken",
       "abbr": "SEA",
-      "odds": "+652074",
+      "odds": "+384515",
       "prob": 0.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -346,7 +346,7 @@
     {
       "name": "Philadelphia Flyers",
       "abbr": "PHI",
-      "odds": "+517141",
+      "odds": "+681718",
       "prob": 0.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -354,7 +354,7 @@
     {
       "name": "Toronto Maple Leafs",
       "abbr": "TOR",
-      "odds": "+428471",
+      "odds": "+333233",
       "prob": 0.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -362,7 +362,7 @@
     {
       "name": "Calgary Flames",
       "abbr": "CGY",
-      "odds": "+3749900",
+      "odds": "+2999900",
       "prob": 0.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
@@ -370,7 +370,7 @@
     {
       "name": "Detroit Red Wings",
       "abbr": "DET",
-      "odds": "+7499900",
+      "odds": "+4999900",
       "prob": 0.0,
       "tier": "horse",
       "status": "Live odds (hockeystats)"
